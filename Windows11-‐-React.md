@@ -6,10 +6,6 @@
 
 https://win.react.yunair.cn/
 
-## 项目截图
-
-![screenshot](./assets/screenshot.png)
-
 ### 启动项目
 
 `npm install`
